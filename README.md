@@ -1,15 +1,19 @@
-# HTML & CSS Practice
+# Hasibur Rahman | Web Developer
 
-My learning journey in web development.
+I build responsive websites with HTML, CSS and JavaScript.
 
-## Projects
-- [Landing Page](https://ur-phantom.github.io/html-css-practice/)
-- [To-do App](https://ur-phantom.github.io/html-css-practice/js-todo.html)
-
-## Live Demo
+## Live Portfolio
 https://ur-phantom.github.io/html-css-practice/
 
-## What I used
-- HTML5 (semantic tags, forms)
-- CSS3 (Flexbox, Grid, variables, dark mode)
+## Projects
+- [Landing Page](https://ur-phantom.github.io/html-css-practice/Landing.html)
+- [To-do App](https://ur-phantom.github.io/html-css-practice/js-todo.html)
+- [Weather App](https://ur-phantom.github.io/html-css-practice/weather-pro.html)
+
+## Skills
+- HTML5, CSS3 (Flexbox, Grid, responsive design)
+- JavaScript (DOM, fetch, async/await, localStorage)
 - Git and GitHub
+
+## Contact
+GitHub: [ur-phantom](https://github.com/ur-phantom)

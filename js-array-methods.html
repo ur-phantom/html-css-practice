@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+
+<body>
+    <h1>Student Result</h1>
+
+    <script>
+        const students = [
+            { name: "Rahim", marks: 80 },
+            { name: "Karim", marks: 65 },
+            { name: "Salam", marks: 79 },
+            { name: "Riya", marks: 67 },
+            { name: "Mohona", marks: 86 }
+        ];
+
+        const newMarks = students.map(function (student) {
+            return student.marks + 5;
+        });
+
+        console.log(newMarks);
+        console.log(students);
+
+        const passed = students.filter(function (student) {
+            return student.marks >= 70;
+        });
+
+        console.log(passed);
+
+        const failed = students.filter(function (student) {
+            return student.marks < 70;
+        });
+
+        console.log(failed);
+
+        const marks = students.filter(function (student) {
+            return student.marks + 5;
+        });
+
+        console.log(marks);
+
+        const names = students.map(function (student) {
+            return student.name;
+        });
+
+        console.log(names);
+
+        const passedName = students
+        .filter(function (student) {
+            return student.marks >= 70;
+        })
+        .map(function (student) {
+            return student.name;
+        });
+
+        console.log(passedName);
+
+        const highmarks = students
+        .filter(function (student) {
+            return student.marks >75;
+        })
+        .map(function (student) {
+            return student.name;
+        });
+
+        console.log(highmarks)
+    </script>
+</body>
+
+</html>

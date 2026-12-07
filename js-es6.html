@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Es6 Practice</title>
+</head>
+
+<body>
+    <h1>Students details</h1>
+
+    <script>
+        const students = [
+            { name: "Rahim", marks: 80 },
+            { name: "Karim", marks: 65 },
+            { name: "Salam", marks: 79 },
+            { name: "Riya", marks: 67 },
+            { name: "Mohona", marks: 86 }
+        ];
+
+        const names = students.map(student => student.name);
+        console.log(names);
+
+        const passed = students.filter(student => student.marks >= 70);
+        console.log(passed);
+
+        const highmarks = students
+            .filter(student => student.marks > 75)
+            .map(student => student.name);
+        console.log(highmarks);
+
+        console.log(`Total students: ${students.length}`);
+
+        const first = students[0];
+        console.log(`${first.name} got ${first.marks} marks`);
+
+        const square = n => n * n;
+
+        console.log(square(6));
+    </script>
+</body>
+
+</html>

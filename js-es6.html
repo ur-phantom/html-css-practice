@@ -38,6 +38,17 @@
         const square = n => n * n;
 
         console.log(square(6));
+
+        const mohona = students.find(s => s.name === "Mohona");
+
+        console.log(mohona.marks);
+
+        const total = students.reduce((sum, s) => sum + s.marks, 0);
+        console.log(total);
+
+        const average = total / students.length;
+        console.log(average);
+        console.log(`Average marks: ${average}`);
     </script>
 </body>
 

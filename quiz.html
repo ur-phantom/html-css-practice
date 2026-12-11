@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+</head>
+<body>
+    <h1>Quiz</h1>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+
+    <script>
+        const questions = [
+            {
+                question: "What does HTML stand for?",
+                options: ["Hyper Text Markup Language", "High Tech modern language", "Home Tool Markup Language"],
+                answer: 0
+            },
+            {
+                question: "Which language adds style to a web page?",
+                options: ["JavaScript", "CSS", "Python"],
+                answer: 1
+            },
+            {
+                question: "Which symbol is used for an id selector in CSS?",
+                options: [".", "#", "*"],
+                answer: 1
+            },
+            {
+                question: "Which tag is used to create a hyperlink in HTML?",
+                options: ["<link>", "<a>", "<href>"],
+                answer: 1
+            },
+            {
+                question: "Which is the largest heading tag in HTML?",
+                options: ["<h6>", "<head>", "<h1>"],
+                answer: 2
+            }
+        ];
+
+        const questionEl = document.querySelector("#question");
+        const optionsEl = document.querySelector("#options");
+
+        let currentIndex = 0;
+        let score = 0;
+
+        function showQuestion() {
+            const q = questions[currentIndex];
+            questionEl.textContent = q.question;
+            optionsEl.innerHTML = "";
+
+            for (let i = 0; i < q.options.length; i++) {
+                const button = document.createElement("button");
+                button.textContent = q.options[i];
+                button.addEventListener("click", function () {
+                    if (i === q.answer) {
+                        score++;
+                    }
+
+                    currentIndex++;
+
+                    if (currentIndex < questions.length) {
+                        showQuestion();
+                    } else {
+                        showResult();
+                    }
+                });
+                optionsEl.appendChild(button);
+            }
+        }
+
+        function showResult() {
+            questionEl.textContent = "Quiz finished!";
+            optionsEl.innerHTML = "";
+            const result = document.createElement("p");
+            result.textContent = `Your score: ${score} / ${questions.length}`;
+            optionsEl.appendChild(result);
+        }
+
+        showQuestion();
+    </script>
+</body>
+</html>
